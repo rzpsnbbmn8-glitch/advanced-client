@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "advanced_client",
+  "version": "${version}",
+  "name": "Advanced Client",
+  "description": "A configurable Fabric client utility mod.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.advancedclient.AdvancedClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
